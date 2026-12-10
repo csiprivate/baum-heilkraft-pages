@@ -198,7 +198,7 @@ main:focus:not(:focus-visible) { outline: none; }
 
 .landschaft {
   margin-left: 1.55cqi;
-  padding: 0.45cqi 3.45cqi;
+  padding: 0;
   border: 1px solid #c3a264;
   background: #fbf9ef;
 }
@@ -327,7 +327,7 @@ main:focus:not(:focus-visible) { outline: none; }
   .signet { width: clamp(11.5rem, 53cqi, 15rem); }
   .shoplink { font-size: 1.45rem; }
   .shoplink::before, .shoplink::after { width: 2.3rem; }
-  .landschaft { width: 100%; margin: 0; padding: 0.3rem 3%; }
+  .landschaft { width: 100%; margin: 0; }
   .blattlinie { margin-top: 0.95rem; gap: 0.6rem; }
   .blattlinie img { width: 2.55rem; }
   .praxis { margin: 0.9rem 0 0; gap: 1.5rem; }
