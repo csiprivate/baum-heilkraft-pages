@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="de-CH">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fcf6f1" />
+    <meta name="description" content="Per E-Mail bei Maria Interesse am Newsletter anmelden." />
+    <title>Newsletter · Baumheilkraft</title>
+    <link rel="icon" type="image/jpeg" href="assets/baumheilkraft-logo.jpg" />
+    <link
+      rel="preload"
+      href="assets/schriften/baskervville-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="unterseiten.css" />
+    <script src="script.js" defer></script>
+    <script src="js/post.js" defer></script>
+  </head>
+  <body class="unterseite">
+    <a class="sprunglink" href="#inhalt">Zum Inhalt</a>
+    <div class="seite">
+      <div class="satzspiegel">
+        <header class="seitenkopf">
+          <div class="marke">
+            <p class="markentitel">
+              <a class="wortmarke" href="./index.html" aria-label="Baumheilkraft – Startseite">
+                <img src="assets/blattornament.webp" width="58" height="40" alt="" />
+                <span>Baumheilkraft</span>
+              </a>
+            </p>
+            <p class="leitsatz">Regeneration · Förderung · Wachstum</p>
+          </div>
+          <button
+            class="menuschalter"
+            type="button"
+            aria-controls="hauptnavigation"
+            aria-expanded="false"
+            hidden
+          >
+            Menü <span class="menulinien" aria-hidden="true"></span>
+          </button>
+          <nav id="hauptnavigation" aria-label="Hauptnavigation">
+            <ul>
+              <li><a href="baumheilkunde.html">Baumheilkunde</a></li>
+              <li><a href="ueber-mich.html">Über mich</a></li>
+              <li><a href="shop.html">Shop</a></li>
+              <li><a href="gaestebuch.html">Gästebuch</a></li>
+              <li><a href="kontakt.html" aria-current="location">Kontakt</a></li>
+            </ul>
+          </nav>
+        </header>
+        <div class="linie kopflinie" aria-hidden="true"><span class="punkt"></span></div>
+        <main id="inhalt" class="innen" tabindex="-1">
+          <div class="wegzeile">
+            <nav class="pfad" aria-label="Seitenpfad">
+              <a href="index.html">Startseite</a><span class="pfadtrenner" aria-hidden="true">/</span
+              ><span aria-current="page">Newsletter</span>
+            </nav>
+          </div>
+          <header class="einstieg mit-bild">
+            <div>
+              <h1>Newsletter</h1>
+              <p class="vorspann">
+                Wenn du Nachrichten aus meiner Praxis und Hinweise auf Veranstaltungen erhalten möchtest,
+                kannst du dich bei mir per E-Mail dafür melden.
+              </p>
+            </div>
+            <figure class="bildrahmen hochformat">
+              <img
+                src="assets/baumessenzen-im-korb.webp"
+                alt="Marias Korb mit frischen Blättern und Baum-Essenzen nach Richter"
+                width="800"
+                height="1199"
+              />
+            </figure>
+          </header>
+          <section class="kapitel schmal">
+            <h2>Interesse am Newsletter</h2>
+            <form class="formular" data-mail="newsletter" hidden>
+              <label
+                >Deine E-Mail-Adresse<input name="email" type="email" autocomplete="email" required
+              /></label>
+              <p class="hinweis">Du kannst die Anfrage vor dem Versenden in deinem Mailprogramm prüfen.</p>
+              <button class="knopf" type="submit">Anmeldung per E-Mail vorbereiten</button>
+              <div data-antwort class="rueckmeldung" aria-live="polite"></div>
+            </form>
+            <noscript
+              ><a href="mailto:masiegrist@hotmail.com?subject=Newsletter"
+                >Newsletter per E-Mail anfragen</a
+              ></noscript
+            ><a class="textlink" href="datenschutz.html">Datenschutz</a>
+          </section>
+        </main>
+        <footer class="fuss">
+          <div class="linie blattlinie" aria-hidden="true">
+            <img src="assets/blattornament.webp" alt="" width="58" height="40" />
+          </div>
+          <div class="fussinhalt">
+            <a class="fussmarke" href="index.html"
+              ><img
+                src="assets/baumheilkraft-logo.jpg"
+                width="1254"
+                height="1254"
+                loading="lazy"
+                alt=""
+              />Baumheilkraft<span>Maria Siegrist-Bellmont · Hüntwangen</span></a
+            >
+            <nav aria-label="Praxis und Angebote">
+              <a href="ausbildung.html">Meine Ausbildung</a><a href="coaching.html">Coaching</a
+              ><a href="delphis-kosmetik.html">Delphis-Kosmetik</a><a href="blog.html">Blog</a
+              ><a href="links.html">Empfehlungen</a><a href="newsletter.html">Newsletter</a>
+            </nav>
+            <nav aria-label="Service und Rechtliches">
+              <a href="warenkorb.html">Warenkorb</a><a href="lieferung.html">Lieferung und Zahlung</a
+              ><a href="agb.html">AGB</a><a href="impressum.html">Impressum</a
+              ><a href="datenschutz.html">Datenschutz</a>
+            </nav>
+          </div>
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,344 @@
+@font-face {
+  font-family: "Baskervville";
+  src: url("assets/schriften/baskervville-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  --papier: #fcf6f1;
+  --tinte: #3b4321;
+  --bronze: #805b1e;
+  --gold: #c99e52;
+  --gold-hell: #e0bb70;
+  --haarlinie: linear-gradient(to right, transparent, var(--gold) 12%, var(--gold) 88%, transparent);
+  font-family: "Baskervville", Georgia, serif;
+  color: var(--tinte);
+  background: var(--papier);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body, h1, h2, h3, p, ul, dl, dd, figure { margin: 0; }
+body {
+  min-width: 0;
+  background: var(--papier) url("assets/papier-und-aquarell.webp") center / 100% 100% no-repeat;
+}
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; }
+img { display: block; }
+:focus-visible { outline: 2px solid var(--bronze); outline-offset: 5px; }
+main:focus:not(:focus-visible) { outline: none; }
+
+.sprunglink {
+  position: fixed;
+  z-index: 2;
+  top: 0.5rem;
+  left: 0.5rem;
+  padding: 0.65rem 1rem;
+  background: var(--papier);
+  transform: translateY(-160%);
+}
+.sprunglink:focus { transform: none; }
+
+.seite {
+  max-width: 105rem;
+  min-height: 100vh;
+  min-height: 100svh;
+  margin-inline: auto;
+  container-type: inline-size;
+}
+.satzspiegel {
+  width: 91.6667%;
+  margin-inline: auto;
+  padding-bottom: clamp(4.5rem, 6.1cqi, 7rem);
+}
+
+.seitenkopf {
+  display: grid;
+  grid-template-columns: 44.5% 1fr;
+  align-items: center;
+  column-gap: 2.2%;
+  min-height: clamp(6.25rem, 8.14cqi, 8.55rem);
+}
+.marke { justify-self: center; text-align: center; }
+.marke h1 { font-size: inherit; font-weight: inherit; }
+.wortmarke { display: flex; flex-direction: column; align-items: center; }
+.wortmarke img { width: clamp(2rem, 3.08cqi, 3.2rem); height: auto; margin-bottom: 0.15em; }
+.wortmarke span {
+  font-size: clamp(1.72rem, 2.46cqi, 2.65rem);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0.115em;
+  text-transform: uppercase;
+}
+.leitsatz {
+  margin-top: 0.35em;
+  color: var(--bronze);
+  font-size: clamp(0.67rem, 0.91cqi, 1rem);
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.seitenkopf nav { padding: 1.78cqi 0.5cqi 0 0; }
+.seitenkopf ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0;
+}
+.seitenkopf li { white-space: nowrap; }
+.seitenkopf nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: clamp(1.04rem, 1.59cqi, 1.7rem);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
+.seitenkopf nav a:hover, .shoplink:hover, .person:hover h2, .ausbildung:hover h3 {
+  color: var(--bronze);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+.menuschalter { display: none; }
+
+.linie { display: flex; justify-content: center; align-items: center; }
+.linie::before, .linie::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--gold) 18%);
+}
+.linie::after { transform: scaleX(-1); }
+.punkt {
+  display: block;
+  width: 0.52em;
+  aspect-ratio: 1;
+  flex: none;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  background: var(--gold-hell);
+}
+.kopflinie { gap: clamp(1rem, 1.8cqi, 1.9rem); }
+.kopflinie .punkt { width: clamp(6px, 0.64cqi, 10px); }
+
+.auftakt {
+  display: grid;
+  grid-template-columns: 34% 3.2% minmax(0, 1fr);
+  align-items: center;
+  margin: clamp(1.05rem, 1.56cqi, 1.65rem) 2.92% 0;
+}
+.signetbereich {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: clamp(0.4rem, 1.05cqi, 1.1rem);
+  padding-top: 0.7cqi;
+}
+.signet {
+  width: 90%;
+  height: auto;
+  box-shadow: 0 0 14px 7px rgb(253 249 246 / 75%);
+}
+.shoplink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55em;
+  max-width: 100%;
+  min-height: 44px;
+  font-size: clamp(1.35rem, 1.9cqi, 2rem);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.shoplink::before, .shoplink::after {
+  content: "";
+  width: clamp(2.25rem, 4cqi, 4.2rem);
+  height: 9px;
+  background:
+    radial-gradient(circle at 4px 50%, var(--gold-hell) 3px, var(--gold) 3.6px, transparent 4px),
+    linear-gradient(var(--gold), var(--gold)) right center / calc(100% - 14px) 1px no-repeat;
+}
+.shoplink::after { transform: scaleX(-1); }
+
+.trennsteg {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  justify-self: center;
+}
+.trennsteg::before, .trennsteg::after {
+  content: "";
+  width: 1px;
+  flex: 1;
+  background: linear-gradient(to bottom, transparent, var(--gold) 80%);
+}
+.trennsteg::after { transform: rotate(180deg); }
+.mit-blatt { height: 86%; }
+.mit-blatt::before { flex: 0.78; }
+.blattknoten {
+  display: grid;
+  justify-items: center;
+  gap: clamp(0.3rem, 0.62cqi, 0.65rem);
+  padding-block: 0.65cqi;
+}
+.blattknoten img { width: clamp(1.4rem, 2.35cqi, 2.5rem); height: auto; }
+.blattknoten .punkt, .profiltrennung .punkt { width: clamp(5px, 0.49cqi, 8px); }
+
+.landschaft {
+  margin-left: 1.55cqi;
+  padding: 0.45cqi 3.45cqi;
+  border: 1px solid #c3a264;
+  background: #fbf9ef;
+}
+.landschaft img { width: 100%; height: auto; }
+
+.blattlinie { gap: 0.65cqi; margin-top: 1.16cqi; }
+.blattlinie img { width: clamp(2.3rem, 3.75cqi, 4rem); height: auto; }
+.praxis {
+  margin: 0.82cqi 3.75% 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1.39fr) 6cqi minmax(0, 1fr);
+  align-items: center;
+}
+.person {
+  display: grid;
+  grid-template-columns: 9.44cqi minmax(0, 1fr);
+  align-items: center;
+  gap: 2cqi;
+}
+.portraet { width: 100%; height: auto; }
+.personentext { text-align: center; padding-bottom: 1cqi; }
+.familienname { white-space: nowrap; }
+.person h2 {
+  font-size: clamp(2.1rem, 3.34cqi, 3.55rem);
+  font-weight: 400;
+  letter-spacing: -0.018em;
+  line-height: 1.1;
+}
+.namenslinie { gap: 0.45cqi; margin: 1.66cqi 0 1.15cqi; }
+.namenslinie .punkt { width: clamp(5px, 0.46cqi, 7px); }
+.standort, .ausbildung h3 {
+  font-size: clamp(1.05rem, 1.7cqi, 1.85rem);
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  line-height: 1.15;
+  text-transform: uppercase;
+}
+.standort { font-size: clamp(1.05rem, 1.63cqi, 1.75rem); }
+.profiltrennung { height: 95%; gap: 0.6cqi; margin-right: 0.5cqi; }
+.ausbildung { display: block; padding-bottom: 1.55cqi; }
+.ausbildung h3 { margin-bottom: 0.65em; letter-spacing: 0.18em; }
+.ausbildung dl > div {
+  display: grid;
+  grid-template-columns: 34% 1fr;
+  position: relative;
+  align-items: baseline;
+  padding: 0.49cqi 0;
+  font-size: clamp(1.12rem, 1.61cqi, 1.72rem);
+  font-weight: 400;
+  line-height: 1.45;
+}
+.ausbildung dl > div::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 1px;
+  background: var(--haarlinie);
+}
+.ausbildung dt { white-space: nowrap; font-variant-numeric: lining-nums; letter-spacing: 0.035em; }
+.ausbildung dd { font-size: 0.97em; letter-spacing: -0.012em; }
+
+@media (max-width: 65rem) {
+  .seitenkopf { grid-template-columns: 38% 1fr; }
+  .leitsatz { letter-spacing: 0.1em; }
+  .praxis { margin-inline: 1.5%; grid-template-columns: minmax(0, 1.3fr) 4cqi minmax(0, 1fr); }
+  .person { gap: 1.5cqi; }
+  .person h2 { font-size: clamp(1.85rem, 3.45cqi, 2.25rem); }
+  .standort, .ausbildung h3 { letter-spacing: 0.1em; }
+}
+
+@media (max-width: 52rem) {
+  .seitenkopf { grid-template-columns: 1fr auto; gap: 0 1rem; padding: 0.65rem 0; }
+  .marke { justify-self: start; padding-left: clamp(0rem, 4vw, 2.5rem); }
+  .seitenkopf nav { grid-column: 1 / -1; padding: 0.7rem 0 0; }
+  .seitenkopf ul { flex-wrap: wrap; justify-content: center; gap: 0 1.2rem; }
+  .seitenkopf nav a { font-size: 1.3rem; }
+  .menuschalter:not([hidden]) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    min-height: 44px;
+    padding: 0.4rem 0.65rem;
+    border: 1px solid var(--gold);
+    background: var(--papier);
+    font-size: 1.2rem;
+  }
+  .menulinien {
+    width: 1rem;
+    height: 0.47rem;
+    border-block: 1px solid currentColor;
+  }
+  .menuschalter:not([hidden])[aria-expanded="false"] + nav { display: none; }
+  .shoplink { gap: 0.4em; }
+  .shoplink::before, .shoplink::after { width: clamp(1.4rem, 3.25cqi, 2.5rem); }
+  .praxis { grid-template-columns: minmax(0, 1fr); gap: 1.6rem; margin: 1.15rem 4% 0; }
+  .profiltrennung { display: none; }
+  .person { grid-template-columns: min(20%, 7rem) minmax(0, 1fr); gap: 1.4rem; }
+  .person h2 { font-size: clamp(2rem, 5.6cqi, 2.8rem); }
+  .personentext, .ausbildung { padding-bottom: 0; }
+  .ausbildung dl > div { padding-block: 0.5rem; grid-template-columns: 28% 1fr; }
+}
+
+@media (max-width: 42rem) {
+  body { background-size: auto 100%; }
+  .seite::before {
+    content: "";
+    pointer-events: none;
+    position: absolute;
+    inset: 0 auto auto 0;
+    width: 16%;
+    height: 7rem;
+    background: url("assets/papier-und-aquarell.webp") -0.65rem -0.55rem / 32rem auto no-repeat;
+    mask-image: radial-gradient(ellipse at top left, black 30%, transparent 76%);
+  }
+  .satzspiegel { position: relative; width: 90%; padding-bottom: 5.25rem; }
+  .seitenkopf { min-height: 0; padding-block: 0.6rem; column-gap: 0.4rem; }
+  .marke { padding-left: 0; }
+  .wortmarke img { width: 2rem; margin-bottom: 0.1rem; }
+  .wortmarke span { font-size: clamp(1.05rem, 5.85cqi, 2rem); letter-spacing: 0.075em; }
+  .leitsatz { font-size: clamp(0.55rem, 2.45cqi, 0.73rem); letter-spacing: 0.07em; }
+  .menuschalter:not([hidden]) { padding-inline: 0.45rem; font-size: 1.08rem; }
+  .auftakt { display: flex; flex-direction: column; gap: 1rem; margin: 1rem 0 0; }
+  .mit-blatt { display: none; }
+  .signetbereich { width: 100%; gap: 0.25rem; padding: 0; }
+  .signet { width: clamp(11.5rem, 53cqi, 15rem); }
+  .shoplink { font-size: 1.45rem; }
+  .shoplink::before, .shoplink::after { width: 2.3rem; }
+  .landschaft { width: 100%; margin: 0; padding: 0.3rem 3%; }
+  .blattlinie { margin-top: 0.95rem; gap: 0.6rem; }
+  .blattlinie img { width: 2.55rem; }
+  .praxis { margin: 0.9rem 0 0; gap: 1.5rem; }
+  .person { grid-template-columns: minmax(4.8rem, 25%) minmax(0, 1fr); gap: 0.8rem; }
+  .person h2 { font-size: clamp(1.65rem, 6.55cqi, 2.3rem); text-wrap: balance; }
+  .namenslinie { margin: 0.6rem 0; gap: 0.4rem; }
+  .standort { font-size: clamp(0.78rem, 3.15cqi, 1.05rem); letter-spacing: 0.07em; }
+  .ausbildung h3 { font-size: 1.27rem; letter-spacing: 0.12em; margin-bottom: 0.35rem; }
+  .ausbildung dl > div { grid-template-columns: minmax(5.8rem, 31%) 1fr; column-gap: 0.6rem; }
+}
+
+@media (max-width: 23rem) {
+  .menuschalter:not([hidden]) { gap: 0.35rem; padding-inline: 0.45rem; font-size: 1rem; }
+}

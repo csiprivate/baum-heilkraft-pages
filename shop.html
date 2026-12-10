@@ -1,0 +1,757 @@
+<!doctype html>
+<html lang="de-CH">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fcf6f1" />
+    <meta
+      name="description"
+      content="Die fünf Sortimentsbereiche von Maria mit Einzelpreisen in Schweizer Franken und allen Produktdetails."
+    />
+    <title>Shop · Baumheilkraft</title>
+    <link rel="icon" type="image/jpeg" href="assets/baumheilkraft-logo.jpg" />
+    <link
+      rel="preload"
+      href="assets/schriften/baskervville-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="unterseiten.css" />
+    <script src="script.js" defer></script>
+    <script src="daten/sortiment.js" defer></script>
+    <script src="js/shop.js" defer></script>
+  </head>
+  <body class="unterseite">
+    <a class="sprunglink" href="#inhalt">Zum Inhalt</a>
+    <div class="seite">
+      <div class="satzspiegel">
+        <header class="seitenkopf">
+          <div class="marke">
+            <p class="markentitel">
+              <a class="wortmarke" href="./index.html" aria-label="Baumheilkraft – Startseite">
+                <img src="assets/blattornament.webp" width="58" height="40" alt="" />
+                <span>Baumheilkraft</span>
+              </a>
+            </p>
+            <p class="leitsatz">Regeneration · Förderung · Wachstum</p>
+          </div>
+          <button
+            class="menuschalter"
+            type="button"
+            aria-controls="hauptnavigation"
+            aria-expanded="false"
+            hidden
+          >
+            Menü <span class="menulinien" aria-hidden="true"></span>
+          </button>
+          <nav id="hauptnavigation" aria-label="Hauptnavigation">
+            <ul>
+              <li><a href="baumheilkunde.html">Baumheilkunde</a></li>
+              <li><a href="ueber-mich.html">Über mich</a></li>
+              <li><a href="shop.html" aria-current="page">Shop</a></li>
+              <li><a href="gaestebuch.html">Gästebuch</a></li>
+              <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+          </nav>
+        </header>
+        <div class="linie kopflinie" aria-hidden="true"><span class="punkt"></span></div>
+        <main id="inhalt" class="innen" tabindex="-1">
+          <div class="wegzeile">
+            <nav class="pfad" aria-label="Seitenpfad">
+              <a href="index.html">Startseite</a><span class="pfadtrenner" aria-hidden="true">/</span
+              ><span aria-current="page">Shop</span>
+            </nav>
+            <a class="korblink" href="warenkorb.html">Warenkorb <span data-korbzahl>0</span></a>
+          </div>
+          <header class="einstieg mit-bild">
+            <div>
+              <h1>Shop</h1>
+              <p class="vorspann">
+                Baum-Essenzen nach Richter, Mischungen, Naturkosmetik von Delphis, Bücher und persönliche
+                Coachings aus meiner Praxis.
+              </p>
+              <div class="aktionen">
+                <a class="textlink" href="#sortiment">Zum Sortiment</a
+                ><a class="textlink" href="lieferung.html">Lieferung und Zahlung</a>
+              </div>
+            </div>
+            <figure id="kategoriebild" class="bildrahmen hochformat">
+              <img
+                src="assets/baumessenzen-im-korb.webp"
+                alt="Marias Korb mit frischen Blättern und Baum-Essenzen nach Richter"
+                width="800"
+                height="1199"
+              />
+            </figure>
+          </header>
+          <section id="sortiment" class="sortiment" aria-label="Produktkatalog">
+            <!-- Anfang Kategorien -->
+<nav class="kategorieleiste" aria-label="Produktkategorien" hidden><a href="shop.html#sortiment" data-kat="">Alle Produkte</a>
+<a href="shop.html?kategorie=baum-essenzen#sortiment" data-kat="baum-essenzen">Baum-Essenzen</a>
+<a href="shop.html?kategorie=baum-essenzen-mischungen#sortiment" data-kat="baum-essenzen-mischungen">Baum-Essenzen-Mischungen</a>
+<a href="shop.html?kategorie=natur-kosmetik#sortiment" data-kat="natur-kosmetik">Natur-Kosmetik</a>
+<a href="shop.html?kategorie=buecher#sortiment" data-kat="buecher">Bücher</a>
+<a href="shop.html?kategorie=coachings#sortiment" data-kat="coachings">Coachings</a></nav>
+<!-- Ende Kategorien -->
+            <noscript
+              ><p>
+                Hier findest du das vollständige Sortiment. Über den Produktnamen gelangst du zur passenden
+                Beschreibung.
+              </p></noscript
+            >
+            <form class="filter" id="produktfilter" role="search" hidden>
+              <label
+                >Produkte suchen<input type="search" name="suche" placeholder="Produkt oder Thema"
+              /></label>
+              <label
+                >Sortierung<select name="sort">
+                  <option value="newest">Reihenfolge im Sortiment</option>
+                  <option value="name_asc">Name A–Z</option>
+                  <option value="price_asc">Preis aufsteigend</option>
+                  <option value="price_desc">Preis absteigend</option>
+                </select></label
+              >
+              <button class="textlink" type="reset">Filter zurücksetzen</button>
+            </form>
+            <details id="kategorietext" class="weiterlesen" hidden>
+              <summary></summary>
+              <div class="lesetext"></div>
+            </details>
+            <p id="produktanzahl" class="anzahl" aria-live="polite">Produkte im Sortiment</p>
+            <p id="katalogmeldung" class="rueckmeldung" role="status"></p>
+            <div class="produktliste" id="produktliste">
+              <!-- Anfang Produktkarten -->
+<article class="produktkarte" data-produktkarte="richter-kieferbaum-essenz-nr-1">
+  <a class="produktverweis" href="produkt.html?produkt=richter-kieferbaum-essenz-nr-1#richter-kieferbaum-essenz-nr-1">
+    <span class="produktfoto"><img src="assets/produkte/richter-kieferbaum-essenz-nr-1.webp" alt="Richter Kieferbaum-Essenz Nr. 1" width="300" height="300" loading="lazy"></span>
+    <h2>Richter Kieferbaum-Essenz Nr. 1</h2>
+  </a>
+  <p class="kurzinfo">Thema: Trauer</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-kieferbaum-essenz-nr-1" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="richter-tannenbaum-essenz-nr-2">
+  <a class="produktverweis" href="produkt.html?produkt=richter-tannenbaum-essenz-nr-2#richter-tannenbaum-essenz-nr-2">
+    <span class="produktfoto"><img src="assets/produkte/richter-tannenbaum-essenz-nr-2.webp" alt="Richter Tannenbaum-Essenz Nr. 2" width="300" height="300" loading="lazy"></span>
+    <h2>Richter Tannenbaum-Essenz Nr. 2</h2>
+  </a>
+  <p class="kurzinfo">Thema: Loslassen</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-tannenbaum-essenz-nr-2" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="richter-eschenbaum-essenz-nr-3">
+  <a class="produktverweis" href="produkt.html?produkt=richter-eschenbaum-essenz-nr-3#richter-eschenbaum-essenz-nr-3">
+    <span class="produktfoto"><img src="assets/produkte/richter-eschenbaum-essenz-nr-3.webp" alt="Richter Eschenbaum-Essenz Nr. 3" width="300" height="300" loading="lazy"></span>
+    <h2>Richter Eschenbaum-Essenz Nr. 3</h2>
+  </a>
+  <p class="kurzinfo">Thema: Verjüngung</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-eschenbaum-essenz-nr-3" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="richter-mammutbaum-essenz-nr-4">
+  <a class="produktverweis" href="produkt.html?produkt=richter-mammutbaum-essenz-nr-4#richter-mammutbaum-essenz-nr-4">
+    <span class="produktfoto"><img src="assets/produkte/richter-mammutbaum-essenz-nr-4.webp" alt="Richter Mammutbaum-Essenz Nr. 4" width="300" height="300" loading="lazy"></span>
+    <h2>Richter Mammutbaum-Essenz Nr. 4</h2>
+  </a>
+  <p class="kurzinfo">Thema: Verweilen</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-mammutbaum-essenz-nr-4" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="richter-lindenbaum-essenz-nr-5">
+  <a class="produktverweis" href="produkt.html?produkt=richter-lindenbaum-essenz-nr-5#richter-lindenbaum-essenz-nr-5">
+    <span class="produktfoto"><img src="assets/produkte/richter-lindenbaum-essenz-nr-5.webp" alt="Richter Lindenbaum-Essenz Nr. 5" width="300" height="300" loading="lazy"></span>
+    <h2>Richter Lindenbaum-Essenz Nr. 5</h2>
+  </a>
+  <p class="kurzinfo">Thema: Bewegung</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-lindenbaum-essenz-nr-5" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="richter-birkenbaum-essenz-nr-6">
+  <a class="produktverweis" href="produkt.html?produkt=richter-birkenbaum-essenz-nr-6#richter-birkenbaum-essenz-nr-6">
+    <span class="produktfoto"><img src="assets/produkte/richter-birkenbaum-essenz-nr-6.webp" alt="Richter Birkenbaum-Essenz Nr. 6" width="300" height="300" loading="lazy"></span>
+    <h2>Richter Birkenbaum-Essenz Nr. 6</h2>
+  </a>
+  <p class="kurzinfo">Thema: Grösse</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-birkenbaum-essenz-nr-6" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="richter-kastanien-essenz-nr-7">
+  <a class="produktverweis" href="produkt.html?produkt=richter-kastanien-essenz-nr-7#richter-kastanien-essenz-nr-7">
+    <span class="produktfoto"><img src="assets/produkte/richter-kastanien-essenz-nr-7.webp" alt="Richter Kastanien-Essenz Nr. 7" width="300" height="300" loading="lazy"></span>
+    <h2>Richter Kastanien-Essenz Nr. 7</h2>
+  </a>
+  <p class="kurzinfo">Thema: Geburt</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-kastanien-essenz-nr-7" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="richter-birnenbaum-essenz-nr-8">
+  <a class="produktverweis" href="produkt.html?produkt=richter-birnenbaum-essenz-nr-8#richter-birnenbaum-essenz-nr-8">
+    <span class="produktfoto"><img src="assets/produkte/richter-birnenbaum-essenz-nr-8.webp" alt="Richter Birnenbaum-Essenz Nr. 8" width="300" height="300" loading="lazy"></span>
+    <h2>Richter Birnenbaum-Essenz Nr. 8</h2>
+  </a>
+  <p class="kurzinfo">Thema: Hingabe</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-birnenbaum-essenz-nr-8" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="richter-kirschbaum-essenz-nr-9">
+  <a class="produktverweis" href="produkt.html?produkt=richter-kirschbaum-essenz-nr-9#richter-kirschbaum-essenz-nr-9">
+    <span class="produktfoto"><img src="assets/produkte/richter-kirschbaum-essenz-nr-9.webp" alt="Richter Kirschbaum-Essenz Nr. 9" width="300" height="300" loading="lazy"></span>
+    <h2>Richter Kirschbaum-Essenz Nr. 9</h2>
+  </a>
+  <p class="kurzinfo">Thema: Schuld</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-kirschbaum-essenz-nr-9" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="richter-eichenbaum-essenz-nr-10">
+  <a class="produktverweis" href="produkt.html?produkt=richter-eichenbaum-essenz-nr-10#richter-eichenbaum-essenz-nr-10">
+    <span class="produktfoto"><img src="assets/produkte/richter-eichenbaum-essenz-nr-10.webp" alt="Richter Eichenbaum-Essenz Nr. 10" width="300" height="300" loading="lazy"></span>
+    <h2>Richter Eichenbaum-Essenz Nr. 10</h2>
+  </a>
+  <p class="kurzinfo">Thema: Erleuchtung</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-eichenbaum-essenz-nr-10" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="richter-buchenbaum-essenz-nr-11">
+  <a class="produktverweis" href="produkt.html?produkt=richter-buchenbaum-essenz-nr-11#richter-buchenbaum-essenz-nr-11">
+    <span class="produktfoto"><img src="assets/produkte/richter-buchenbaum-essenz-nr-11.webp" alt="Richter Buchenbaum-Essenz Nr. 11" width="300" height="300" loading="lazy"></span>
+    <h2>Richter Buchenbaum-Essenz Nr. 11</h2>
+  </a>
+  <p class="kurzinfo">Thema: Polarität</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-buchenbaum-essenz-nr-11" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="richter-apfelbaum-essenz-nr-12">
+  <a class="produktverweis" href="produkt.html?produkt=richter-apfelbaum-essenz-nr-12#richter-apfelbaum-essenz-nr-12">
+    <span class="produktfoto"><img src="assets/produkte/richter-apfelbaum-essenz-nr-12.webp" alt="Richter Apfelbaum-Essenz Nr. 12" width="300" height="300" loading="lazy"></span>
+    <h2>Richter Apfelbaum-Essenz Nr. 12</h2>
+  </a>
+  <p class="kurzinfo">Thema: Vereinigung</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-apfelbaum-essenz-nr-12" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="richter-weidenbaum-essenz-nr-13">
+  <a class="produktverweis" href="produkt.html?produkt=richter-weidenbaum-essenz-nr-13#richter-weidenbaum-essenz-nr-13">
+    <span class="produktfoto"><img src="assets/produkte/richter-weidenbaum-essenz-nr-13.webp" alt="Richter Weidenbaum-Essenz Nr. 13" width="300" height="300" loading="lazy"></span>
+    <h2>Richter Weidenbaum-Essenz Nr. 13</h2>
+  </a>
+  <p class="kurzinfo">Thema: Verwandlung</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-weidenbaum-essenz-nr-13" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="richter-pappelbaum-essenz-nr-14">
+  <a class="produktverweis" href="produkt.html?produkt=richter-pappelbaum-essenz-nr-14#richter-pappelbaum-essenz-nr-14">
+    <span class="produktfoto"><img src="assets/produkte/richter-pappelbaum-essenz-nr-14.webp" alt="Richter Pappelbaum-Essenz Nr. 14" width="300" height="300" loading="lazy"></span>
+    <h2>Richter Pappelbaum-Essenz Nr. 14</h2>
+  </a>
+  <p class="kurzinfo">Thema: Mitleid</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-pappelbaum-essenz-nr-14" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="richter-ahornbaum-essenz-nr-15">
+  <a class="produktverweis" href="produkt.html?produkt=richter-ahornbaum-essenz-nr-15#richter-ahornbaum-essenz-nr-15">
+    <span class="produktfoto"><img src="assets/produkte/richter-ahornbaum-essenz-nr-15.webp" alt="Richter Ahornbaum-Essenz Nr. 15" width="300" height="300" loading="lazy"></span>
+    <h2>Richter Ahornbaum-Essenz Nr. 15</h2>
+  </a>
+  <p class="kurzinfo">Thema: Aufgabe</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-ahornbaum-essenz-nr-15" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="richter-laerchenbaum-essenz-nr-16">
+  <a class="produktverweis" href="produkt.html?produkt=richter-laerchenbaum-essenz-nr-16#richter-laerchenbaum-essenz-nr-16">
+    <span class="produktfoto"><img src="assets/produkte/richter-laerchenbaum-essenz-nr-16.webp" alt="Richter Lärchenbaum-Essenz Nr. 16" width="300" height="300" loading="lazy"></span>
+    <h2>Richter Lärchenbaum-Essenz Nr. 16</h2>
+  </a>
+  <p class="kurzinfo">Thema: Bescheidenheit</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-laerchenbaum-essenz-nr-16" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="richter-haselnussbaum-essenz-nr-17">
+  <a class="produktverweis" href="produkt.html?produkt=richter-haselnussbaum-essenz-nr-17#richter-haselnussbaum-essenz-nr-17">
+    <span class="produktfoto"><img src="assets/produkte/richter-haselnussbaum-essenz-nr-17.webp" alt="Richter Haselnussbaum-Essenz Nr. 17" width="300" height="300" loading="lazy"></span>
+    <h2>Richter Haselnussbaum-Essenz Nr. 17</h2>
+  </a>
+  <p class="kurzinfo">Thema: Dankbarkeit</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-haselnussbaum-essenz-nr-17" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="richter-ulmenbaum-essenz-nr-18">
+  <a class="produktverweis" href="produkt.html?produkt=richter-ulmenbaum-essenz-nr-18#richter-ulmenbaum-essenz-nr-18">
+    <span class="produktfoto"><img src="assets/produkte/richter-ulmenbaum-essenz-nr-18.webp" alt="Richter Ulmenbaum-Essenz Nr. 18" width="300" height="300" loading="lazy"></span>
+    <h2>Richter Ulmenbaum-Essenz Nr. 18</h2>
+  </a>
+  <p class="kurzinfo">Thema: Hergeben</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-ulmenbaum-essenz-nr-18" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="richter-ginkgobaum-essenz-nr-19">
+  <a class="produktverweis" href="produkt.html?produkt=richter-ginkgobaum-essenz-nr-19#richter-ginkgobaum-essenz-nr-19">
+    <span class="produktfoto"><img src="assets/produkte/richter-ginkgobaum-essenz-nr-19.webp" alt="Richter Ginkgobaum-Essenz Nr. 19" width="300" height="300" loading="lazy"></span>
+    <h2>Richter Ginkgobaum-Essenz Nr. 19</h2>
+  </a>
+  <p class="kurzinfo">Thema: Beobachtung</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-ginkgobaum-essenz-nr-19" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="richter-mandelbaum-essenz-nr-20">
+  <a class="produktverweis" href="produkt.html?produkt=richter-mandelbaum-essenz-nr-20#richter-mandelbaum-essenz-nr-20">
+    <span class="produktfoto"><img src="assets/produkte/richter-mandelbaum-essenz-nr-20.webp" alt="Richter Mandelbaum-Essenz Nr. 20" width="300" height="300" loading="lazy"></span>
+    <h2>Richter Mandelbaum-Essenz Nr. 20</h2>
+  </a>
+  <p class="kurzinfo">Thema: Spenden</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-mandelbaum-essenz-nr-20" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="richter-akazienbaum-essenz-nr-21">
+  <a class="produktverweis" href="produkt.html?produkt=richter-akazienbaum-essenz-nr-21#richter-akazienbaum-essenz-nr-21">
+    <span class="produktfoto"><img src="assets/produkte/richter-akazienbaum-essenz-nr-21.webp" alt="Richter Akazienbaum-Essenz Nr. 21" width="300" height="300" loading="lazy"></span>
+    <h2>Richter Akazienbaum-Essenz Nr. 21</h2>
+  </a>
+  <p class="kurzinfo">Thema: Nächstenliebe</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-akazienbaum-essenz-nr-21" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="richter-eibenbaum-essenz-nr-22">
+  <a class="produktverweis" href="produkt.html?produkt=richter-eibenbaum-essenz-nr-22#richter-eibenbaum-essenz-nr-22">
+    <span class="produktfoto"><img src="assets/produkte/richter-eibenbaum-essenz-nr-22.webp" alt="Richter Eibenbaum-Essenz Nr. 22" width="300" height="300" loading="lazy"></span>
+    <h2>Richter Eibenbaum-Essenz Nr. 22</h2>
+  </a>
+  <p class="kurzinfo">Thema: Wissen</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-eibenbaum-essenz-nr-22" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="richter-lebensbaum-essenz-nr-23">
+  <a class="produktverweis" href="produkt.html?produkt=richter-lebensbaum-essenz-nr-23#richter-lebensbaum-essenz-nr-23">
+    <span class="produktfoto"><img src="assets/produkte/richter-lebensbaum-essenz-nr-23.webp" alt="Richter Lebensbaum-Essenz Nr. 23" width="150" height="150" loading="lazy"></span>
+    <h2>Richter Lebensbaum-Essenz Nr. 23</h2>
+  </a>
+  <p class="kurzinfo">Thema: Überwindung</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-lebensbaum-essenz-nr-23" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="richter-erlenbaum-essenz-nr-24">
+  <a class="produktverweis" href="produkt.html?produkt=richter-erlenbaum-essenz-nr-24#richter-erlenbaum-essenz-nr-24">
+    <span class="produktfoto"><img src="assets/produkte/richter-erlenbaum-essenz-nr-24.webp" alt="Richter Erlenbaum-Essenz Nr. 24" width="300" height="300" loading="lazy"></span>
+    <h2>Richter Erlenbaum-Essenz Nr. 24</h2>
+  </a>
+  <p class="kurzinfo">Thema: Berührung</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-erlenbaum-essenz-nr-24" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="richter-walnussbaum-essenz-nr-25">
+  <a class="produktverweis" href="produkt.html?produkt=richter-walnussbaum-essenz-nr-25#richter-walnussbaum-essenz-nr-25">
+    <span class="produktfoto"><img src="assets/produkte/richter-walnussbaum-essenz-nr-25.webp" alt="Richter Walnussbaum-Essenz Nr. 25" width="300" height="300" loading="lazy"></span>
+    <h2>Richter Walnussbaum-Essenz Nr. 25</h2>
+  </a>
+  <p class="kurzinfo">Thema: Grosszügigkeit</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-walnussbaum-essenz-nr-25" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="richter-olivenbaum-essenz-nr-26">
+  <a class="produktverweis" href="produkt.html?produkt=richter-olivenbaum-essenz-nr-26#richter-olivenbaum-essenz-nr-26">
+    <span class="produktfoto"><img src="assets/produkte/richter-olivenbaum-essenz-nr-26.webp" alt="Richter Olivenbaum-Essenz Nr. 26" width="300" height="300" loading="lazy"></span>
+    <h2>Richter Olivenbaum-Essenz Nr. 26</h2>
+  </a>
+  <p class="kurzinfo">Thema: Zuversicht</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-olivenbaum-essenz-nr-26" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="richter-soforthilfe-sh-1-flexibilitaet">
+  <a class="produktverweis" href="produkt.html?produkt=richter-soforthilfe-sh-1-flexibilitaet#richter-soforthilfe-sh-1-flexibilitaet">
+    <span class="produktfoto"><img src="assets/produkte/richter-soforthilfe-sh-1-flexibilitaet.webp" alt="Richter Soforthilfe SH 1 FLEXIBILITÄT" width="246" height="285" loading="lazy"></span>
+    <h2>Richter Soforthilfe SH 1 FLEXIBILITÄT</h2>
+  </a>
+  <p class="kurzinfo">Essenzen-Mischung, Spray 18 ml</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-soforthilfe-sh-1-flexibilitaet" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="richter-soforthilfe-sh-2-vitalitaet">
+  <a class="produktverweis" href="produkt.html?produkt=richter-soforthilfe-sh-2-vitalitaet#richter-soforthilfe-sh-2-vitalitaet">
+    <span class="produktfoto"><img src="assets/produkte/richter-soforthilfe-sh-2-vitalitaet.webp" alt="Richter Soforthilfe SH 2 VITALITÄT" width="247" height="260" loading="lazy"></span>
+    <h2>Richter Soforthilfe SH 2 VITALITÄT</h2>
+  </a>
+  <p class="kurzinfo">Essenzen-Mischung, Spray 18 ml</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-soforthilfe-sh-2-vitalitaet" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="richter-soforthilfe-sh-3-lebensfreude">
+  <a class="produktverweis" href="produkt.html?produkt=richter-soforthilfe-sh-3-lebensfreude#richter-soforthilfe-sh-3-lebensfreude">
+    <span class="produktfoto"><img src="assets/produkte/richter-soforthilfe-sh-3-lebensfreude.webp" alt="Richter Soforthilfe SH 3 LEBENSFREUDE" width="291" height="318" loading="lazy"></span>
+    <h2>Richter Soforthilfe SH 3 LEBENSFREUDE</h2>
+  </a>
+  <p class="kurzinfo">Essenzen-Mischung, Spray 18 ml</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-soforthilfe-sh-3-lebensfreude" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="richter-soforthilfe-sh-4-kampfgeist">
+  <a class="produktverweis" href="produkt.html?produkt=richter-soforthilfe-sh-4-kampfgeist#richter-soforthilfe-sh-4-kampfgeist">
+    <span class="produktfoto"><img src="assets/produkte/richter-soforthilfe-sh-4-kampfgeist.webp" alt="Richter Soforthilfe SH 4 KAMPFGEIST" width="346" height="380" loading="lazy"></span>
+    <h2>Richter Soforthilfe SH 4 KAMPFGEIST</h2>
+  </a>
+  <p class="kurzinfo">Essenzen-Mischung, Spray 18 ml</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-soforthilfe-sh-4-kampfgeist" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="richter-soforthilfe-sh-5-ausstrahlung">
+  <a class="produktverweis" href="produkt.html?produkt=richter-soforthilfe-sh-5-ausstrahlung#richter-soforthilfe-sh-5-ausstrahlung">
+    <span class="produktfoto"><img src="assets/produkte/richter-soforthilfe-sh-5-ausstrahlung.webp" alt="Richter Soforthilfe SH 5 AUSSTRAHLUNG" width="262" height="310" loading="lazy"></span>
+    <h2>Richter Soforthilfe SH 5 AUSSTRAHLUNG</h2>
+  </a>
+  <p class="kurzinfo">Essenzen-Mischung, Spray 18 ml</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-soforthilfe-sh-5-ausstrahlung" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="richter-soforthilfe-sh-6-erholung">
+  <a class="produktverweis" href="produkt.html?produkt=richter-soforthilfe-sh-6-erholung#richter-soforthilfe-sh-6-erholung">
+    <span class="produktfoto"><img src="assets/produkte/richter-soforthilfe-sh-6-erholung.webp" alt="Richter Soforthilfe SH 6 ERHOLUNG" width="317" height="373" loading="lazy"></span>
+    <h2>Richter Soforthilfe SH 6 ERHOLUNG</h2>
+  </a>
+  <p class="kurzinfo">Essenzen-Mischung, Spray 18 ml</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-soforthilfe-sh-6-erholung" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="richter-soforthilfe-sh-7-atmung">
+  <a class="produktverweis" href="produkt.html?produkt=richter-soforthilfe-sh-7-atmung#richter-soforthilfe-sh-7-atmung">
+    <span class="produktfoto"><img src="assets/produkte/richter-soforthilfe-sh-7-atmung.webp" alt="Richter Soforthilfe SH 7 ATMUNG" width="288" height="323" loading="lazy"></span>
+    <h2>Richter Soforthilfe SH 7 ATMUNG</h2>
+  </a>
+  <p class="kurzinfo">Essenzen-Mischung, Spray 18 ml</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-soforthilfe-sh-7-atmung" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="richter-soforthilfe-sh-8-kreativitaet">
+  <a class="produktverweis" href="produkt.html?produkt=richter-soforthilfe-sh-8-kreativitaet#richter-soforthilfe-sh-8-kreativitaet">
+    <span class="produktfoto"><img src="assets/produkte/richter-soforthilfe-sh-8-kreativitaet.webp" alt="Richter Soforthilfe SH 8 KREATIVITÄT" width="284" height="351" loading="lazy"></span>
+    <h2>Richter Soforthilfe SH 8 KREATIVITÄT</h2>
+  </a>
+  <p class="kurzinfo">Essenzen-Mischung, Spray 18 ml</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-soforthilfe-sh-8-kreativitaet" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="richter-soforthilfe-sh-9-aufbruch">
+  <a class="produktverweis" href="produkt.html?produkt=richter-soforthilfe-sh-9-aufbruch#richter-soforthilfe-sh-9-aufbruch">
+    <span class="produktfoto"><img src="assets/produkte/richter-soforthilfe-sh-9-aufbruch.webp" alt="Richter Soforthilfe SH 9 AUFBRUCH" width="287" height="310" loading="lazy"></span>
+    <h2>Richter Soforthilfe SH 9 AUFBRUCH</h2>
+  </a>
+  <p class="kurzinfo">Essenzen-Mischung, Spray 18 ml</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-soforthilfe-sh-9-aufbruch" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="richter-soforthilfe-sh-010-erste-hilfe">
+  <a class="produktverweis" href="produkt.html?produkt=richter-soforthilfe-sh-010-erste-hilfe#richter-soforthilfe-sh-010-erste-hilfe">
+    <span class="produktfoto"><img src="assets/produkte/richter-soforthilfe-sh-010-erste-hilfe.webp" alt="Richter Soforthilfe SH 010 ERSTE HILFE" width="338" height="360" loading="lazy"></span>
+    <h2>Richter Soforthilfe SH 010 ERSTE HILFE</h2>
+  </a>
+  <p class="kurzinfo">Erste Hilfe in jeder Lebenssituation</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="richter-soforthilfe-sh-010-erste-hilfe" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="delphis-tagescreme-50ml">
+  <a class="produktverweis" href="produkt.html?produkt=delphis-tagescreme-50ml#delphis-tagescreme-50ml">
+    <span class="produktfoto"><img src="assets/produkte/delphis-tagescreme-50ml.webp" alt="DELPHIS Tagescreme 50ml" width="500" height="500" loading="lazy"></span>
+    <h2>DELPHIS Tagescreme 50ml</h2>
+  </a>
+  <p class="kurzinfo">Für den Schutz und die tägliche Pflege empfindlicher Haut.</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 67.00</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="delphis-tagescreme-50ml" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="delphis-nachtcreme-50ml">
+  <a class="produktverweis" href="produkt.html?produkt=delphis-nachtcreme-50ml#delphis-nachtcreme-50ml">
+    <span class="produktfoto"><img src="assets/produkte/delphis-nachtcreme-50ml.webp" alt="DELPHIS Nachtcreme 50ml" width="500" height="500" loading="lazy"></span>
+    <h2>DELPHIS Nachtcreme 50ml</h2>
+  </a>
+  <p class="kurzinfo">Wertvolle Nahrung für die Gesichtshaut.</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 67.00</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="delphis-nachtcreme-50ml" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="delphis-augenzonen-regeneration-50ml">
+  <a class="produktverweis" href="produkt.html?produkt=delphis-augenzonen-regeneration-50ml#delphis-augenzonen-regeneration-50ml">
+    <span class="produktfoto"><img src="assets/produkte/delphis-augenzonen-regeneration-50ml.webp" alt="DELPHIS Augenzonen-Regeneration 50ml" width="500" height="500" loading="lazy"></span>
+    <h2>DELPHIS Augenzonen-Regeneration 50ml</h2>
+  </a>
+  <p class="kurzinfo">Die spezielle Pflege für die empfindliche Augenpartie.</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 68.00</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="delphis-augenzonen-regeneration-50ml" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="delphis-reinigungsemulsion-200ml">
+  <a class="produktverweis" href="produkt.html?produkt=delphis-reinigungsemulsion-200ml#delphis-reinigungsemulsion-200ml">
+    <span class="produktfoto"><img src="assets/produkte/delphis-reinigungsemulsion-200ml.webp" alt="DELPHIS Reinigungsemulsion 200ml" width="500" height="500" loading="lazy"></span>
+    <h2>DELPHIS Reinigungsemulsion 200ml</h2>
+  </a>
+  <p class="kurzinfo">Schmutzpartikel und überschüssige Talgabsonderungen der Haut werden durch leichtes Einmassieren gelöst.</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 49.00</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="delphis-reinigungsemulsion-200ml" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="delphis-lotion-aphrodite-200ml">
+  <a class="produktverweis" href="produkt.html?produkt=delphis-lotion-aphrodite-200ml#delphis-lotion-aphrodite-200ml">
+    <span class="produktfoto"><img src="assets/produkte/delphis-lotion-aphrodite-200ml.webp" alt="DELPHIS Lotion - Aphrodite 200ml" width="500" height="500" loading="lazy"></span>
+    <h2>DELPHIS Lotion - Aphrodite 200ml</h2>
+  </a>
+  <p class="kurzinfo">Eine liebevolle Zusammenstellung von bio-energetischen Informationsmustern aktiviert die Haut und pflegt sie durch hochwirksame Mineralien.</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 56.00</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="delphis-lotion-aphrodite-200ml" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="delphis-lotion-atalante-200ml">
+  <a class="produktverweis" href="produkt.html?produkt=delphis-lotion-atalante-200ml#delphis-lotion-atalante-200ml">
+    <span class="produktfoto"><img src="assets/produkte/delphis-lotion-atalante-200ml.webp" alt="DELPHIS Lotion - Atalante 200ml" width="500" height="500" loading="lazy"></span>
+    <h2>DELPHIS Lotion - Atalante 200ml</h2>
+  </a>
+  <p class="kurzinfo">Anspruchsvolle Haut, die benötigt und doch nicht richtig aufnimmt, wird gestärkt und zum reagieren gebracht.</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 56.00</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="delphis-lotion-atalante-200ml" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="delphis-fuss-und-handpflege-balsam-200ml">
+  <a class="produktverweis" href="produkt.html?produkt=delphis-fuss-und-handpflege-balsam-200ml#delphis-fuss-und-handpflege-balsam-200ml">
+    <span class="produktfoto"><img src="assets/produkte/delphis-fuss-und-handpflege-balsam-200ml.webp" alt="DELPHIS Fuss- und Handpflege-Balsam 200ml" width="300" height="300" loading="lazy"></span>
+    <h2>DELPHIS Fuss- und Handpflege-Balsam 200ml</h2>
+  </a>
+  <p class="kurzinfo">Für Reflexonen-Massagen hervorragend geeignet</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 48.00</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="delphis-fuss-und-handpflege-balsam-200ml" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="delphis-sonnenpflege-emulsion-200ml">
+  <a class="produktverweis" href="produkt.html?produkt=delphis-sonnenpflege-emulsion-200ml#delphis-sonnenpflege-emulsion-200ml">
+    <span class="produktfoto"><img src="assets/produkte/delphis-sonnenpflege-emulsion-200ml.webp" alt="DELPHIS Sonnenpflege-Emulsion 200ml" width="500" height="500" loading="lazy"></span>
+    <h2>DELPHIS Sonnenpflege-Emulsion 200ml</h2>
+  </a>
+  <p class="kurzinfo">Diese Sonnenpflege-Emulsion pflegt und stabilisiert.</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 58.00</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="delphis-sonnenpflege-emulsion-200ml" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="delphis-sonnenflege-apres-sun-200ml">
+  <a class="produktverweis" href="produkt.html?produkt=delphis-sonnenflege-apres-sun-200ml#delphis-sonnenflege-apres-sun-200ml">
+    <span class="produktfoto"><img src="assets/produkte/delphis-sonnenflege-apres-sun-200ml.webp" alt="DELPHIS Sonnenflege - Apres Sun. 200ml" width="500" height="500" loading="lazy"></span>
+    <h2>DELPHIS Sonnenflege - Apres Sun. 200ml</h2>
+  </a>
+  <p class="kurzinfo">Diese Sonnenpflege harmonisiert die Haut nach dem Sonnenbad.</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 58.00</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="delphis-sonnenflege-apres-sun-200ml" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="delphis-haarwaschmittel-shampoo-fuer-alle-haartypen-200ml">
+  <a class="produktverweis" href="produkt.html?produkt=delphis-haarwaschmittel-shampoo-fuer-alle-haartypen-200ml#delphis-haarwaschmittel-shampoo-fuer-alle-haartypen-200ml">
+    <span class="produktfoto"><img src="assets/produkte/delphis-haarwaschmittel-shampoo-fuer-alle-haartypen-200ml.webp" alt="DELPHIS Haarwaschmittel Shampoo für alle Haartypen 200ml" width="500" height="500" loading="lazy"></span>
+    <h2>DELPHIS Haarwaschmittel Shampoo für alle Haartypen 200ml</h2>
+  </a>
+  <p class="kurzinfo">Delphis Shampoo ist nicht nur eine wirksame Sofortreinigung für alle Ansprüche,</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 39.00</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="delphis-haarwaschmittel-shampoo-fuer-alle-haartypen-200ml" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="delphis-hair-repair-pflegekur-fuer-alle-haartypen-20ml">
+  <a class="produktverweis" href="produkt.html?produkt=delphis-hair-repair-pflegekur-fuer-alle-haartypen-20ml#delphis-hair-repair-pflegekur-fuer-alle-haartypen-20ml">
+    <span class="produktfoto"><img src="assets/produkte/delphis-hair-repair-pflegekur-fuer-alle-haartypen-20ml.webp" alt="DELPHIS Hair Repair Pflegekur für alle Haartypen. 20ml" width="500" height="500" loading="lazy"></span>
+    <h2>DELPHIS Hair Repair Pflegekur für alle Haartypen. 20ml</h2>
+  </a>
+  <p class="kurzinfo">Natürlicher Conditioner für alle Haartypen.</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 42.00</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="delphis-hair-repair-pflegekur-fuer-alle-haartypen-20ml" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="delphis-heilerdenmaske-gesichtsmaske-50ml">
+  <a class="produktverweis" href="produkt.html?produkt=delphis-heilerdenmaske-gesichtsmaske-50ml#delphis-heilerdenmaske-gesichtsmaske-50ml">
+    <span class="produktfoto"><img src="assets/produkte/delphis-heilerdenmaske-gesichtsmaske-50ml.webp" alt="DELPHIS Heilerdenmaske - Gesichtsmaske. 50ml" width="500" height="500" loading="lazy"></span>
+    <h2>DELPHIS Heilerdenmaske - Gesichtsmaske. 50ml</h2>
+  </a>
+  <p class="kurzinfo">DELPHIS Heilerdenmaske regeneriert die Haut von Gesicht und Hals und fördert den Stoffwechsel in jeder Zelle.</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 58.00</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="delphis-heilerdenmaske-gesichtsmaske-50ml" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="delphis-bad-huettenzauber">
+  <a class="produktverweis" href="produkt.html?produkt=delphis-bad-huettenzauber#delphis-bad-huettenzauber">
+    <span class="produktfoto"><img src="assets/delphis-im-korb.webp" alt="Sortimentsfoto der Delphis-Naturkosmetik" width="1200" height="801" loading="lazy"></span>
+    <small class="bildhinweis">Sortimentsbild</small>
+    <h2>DELPHIS Bad Hüttenzauber</h2>
+  </a>
+  <p class="kurzinfo">Dieses Ölbad harmonisiert Körper und Geist.</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.00</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="delphis-bad-huettenzauber" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="buch-der-geist-in-den-baeumen-spricht">
+  <a class="produktverweis" href="produkt.html?produkt=buch-der-geist-in-den-baeumen-spricht#buch-der-geist-in-den-baeumen-spricht">
+    <span class="produktfoto"><img src="assets/produkte/buch-der-geist-in-den-baeumen-spricht.webp" alt="Buch: Der Geist in den Bäumen spricht" width="140" height="109" loading="lazy"></span>
+    <h2>Buch: Der Geist in den Bäumen spricht</h2>
+  </a>
+  <p class="kurzinfo">Autoren Doris und Sven Richter</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 34.50</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="buch-der-geist-in-den-baeumen-spricht" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="buch-orientierung-in-der-partnerschaft">
+  <a class="produktverweis" href="produkt.html?produkt=buch-orientierung-in-der-partnerschaft#buch-orientierung-in-der-partnerschaft">
+    <span class="produktfoto"><img src="assets/produkte/buch-orientierung-in-der-partnerschaft.webp" alt="Buch: Orientierung in der Partnerschaft" width="140" height="124" loading="lazy"></span>
+    <h2>Buch: Orientierung in der Partnerschaft</h2>
+  </a>
+  <p class="kurzinfo">Autoren Doris und Sven Richter</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 43.00</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="buch-orientierung-in-der-partnerschaft" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="online-coaching">
+  <a class="produktverweis" href="produkt.html?produkt=online-coaching#online-coaching">
+    <span class="produktfoto"><img src="assets/produkte/online-coaching.webp" alt="Online-Coaching" width="960" height="720" loading="lazy"></span>
+    <h2>Online-Coaching</h2>
+  </a>
+  <p class="kurzinfo">Via Skype: Mit Hilfe eines einfachen Tests finden wir in einem gemeinsamen Gespräch heraus, wo Du im Moment stehst.</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 150.00</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="online-coaching" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="coaching-ueber-das-telefon">
+  <a class="produktverweis" href="produkt.html?produkt=coaching-ueber-das-telefon#coaching-ueber-das-telefon">
+    <span class="produktfoto"><img src="assets/produkte/coaching-ueber-das-telefon.webp" alt="Coaching über das Telefon" width="1024" height="768" loading="lazy"></span>
+    <h2>Coaching über das Telefon</h2>
+  </a>
+  <p class="kurzinfo">Mit Hilfe eines einfachen Tests finden wir in einem gemeinsamen Gespräch heraus, wo Du im Moment stehst.</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 150.00</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="coaching-ueber-das-telefon" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<article class="produktkarte" data-produktkarte="coaching-in-der-praxisraeumlichkeit">
+  <a class="produktverweis" href="produkt.html?produkt=coaching-in-der-praxisraeumlichkeit#coaching-in-der-praxisraeumlichkeit">
+    <span class="produktfoto"><img src="assets/produkte/coaching-in-der-praxisraeumlichkeit.webp" alt="Coaching in der Praxisräumlichkeit" width="736" height="604" loading="lazy"></span>
+    <h2>Coaching in der Praxisräumlichkeit</h2>
+  </a>
+  <p class="kurzinfo">Mit Hilfe eines einfachen Tests finden wir in einem gemeinsamen Gespräch heraus, wo Du im Moment stehst.</p>
+  <div class="produktaktionen">
+    <span class="preis">CHF 180.00</span>
+    <button class="kleinlink" type="button" data-hinzufuegen="coaching-in-der-praxisraeumlichkeit" hidden>In den Warenkorb</button>
+  </div>
+</article>
+<!-- Ende Produktkarten -->
+            </div>
+            <p id="keine-treffer" hidden>
+              Keine Produkte gefunden. Ändere den Suchbegriff oder wähle eine andere Kategorie.
+            </p>
+          </section>
+        </main>
+        <footer class="fuss">
+          <div class="linie blattlinie" aria-hidden="true">
+            <img src="assets/blattornament.webp" alt="" width="58" height="40" />
+          </div>
+          <div class="fussinhalt">
+            <a class="fussmarke" href="index.html"
+              ><img
+                src="assets/baumheilkraft-logo.jpg"
+                width="1254"
+                height="1254"
+                loading="lazy"
+                alt=""
+              />Baumheilkraft<span>Maria Siegrist-Bellmont · Hüntwangen</span></a
+            >
+            <nav aria-label="Praxis und Angebote">
+              <a href="ausbildung.html">Meine Ausbildung</a><a href="coaching.html">Coaching</a
+              ><a href="delphis-kosmetik.html">Delphis-Kosmetik</a><a href="blog.html">Blog</a
+              ><a href="links.html">Empfehlungen</a><a href="newsletter.html">Newsletter</a>
+            </nav>
+            <nav aria-label="Service und Rechtliches">
+              <a href="warenkorb.html">Warenkorb</a><a href="lieferung.html">Lieferung und Zahlung</a
+              ><a href="agb.html">AGB</a><a href="impressum.html">Impressum</a
+              ><a href="datenschutz.html">Datenschutz</a>
+            </nav>
+          </div>
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>

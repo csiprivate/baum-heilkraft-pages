@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="de-CH">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fcf6f1" />
+    <meta name="description" content="Erfahrungen und Rückmeldungen von Besucherinnen von Marias Praxis." />
+    <title>Gästebuch · Baumheilkraft</title>
+    <link rel="icon" type="image/jpeg" href="assets/baumheilkraft-logo.jpg" />
+    <link
+      rel="preload"
+      href="assets/schriften/baskervville-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="unterseiten.css" />
+    <script src="script.js" defer></script>
+    <script src="js/gaestebuch.js" defer></script>
+  </head>
+  <body class="unterseite">
+    <a class="sprunglink" href="#inhalt">Zum Inhalt</a>
+    <div class="seite">
+      <div class="satzspiegel">
+        <header class="seitenkopf">
+          <div class="marke">
+            <p class="markentitel">
+              <a class="wortmarke" href="./index.html" aria-label="Baumheilkraft – Startseite">
+                <img src="assets/blattornament.webp" width="58" height="40" alt="" />
+                <span>Baumheilkraft</span>
+              </a>
+            </p>
+            <p class="leitsatz">Regeneration · Förderung · Wachstum</p>
+          </div>
+          <button
+            class="menuschalter"
+            type="button"
+            aria-controls="hauptnavigation"
+            aria-expanded="false"
+            hidden
+          >
+            Menü <span class="menulinien" aria-hidden="true"></span>
+          </button>
+          <nav id="hauptnavigation" aria-label="Hauptnavigation">
+            <ul>
+              <li><a href="baumheilkunde.html">Baumheilkunde</a></li>
+              <li><a href="ueber-mich.html">Über mich</a></li>
+              <li><a href="shop.html">Shop</a></li>
+              <li><a href="gaestebuch.html" aria-current="page">Gästebuch</a></li>
+              <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+          </nav>
+        </header>
+        <div class="linie kopflinie" aria-hidden="true"><span class="punkt"></span></div>
+        <main id="inhalt" class="innen" tabindex="-1">
+          <div class="wegzeile">
+            <nav class="pfad" aria-label="Seitenpfad">
+              <a href="index.html">Startseite</a><span class="pfadtrenner" aria-hidden="true">/</span
+              ><span aria-current="page">Gästebuch</span>
+            </nav>
+          </div>
+          <header class="einstieg mit-bild kompakter-einstieg">
+            <div>
+              <h1>Gästebuch</h1>
+              <p class="vorspann">
+                Hier haben Besucherinnen meiner Praxis ihre persönlichen Erfahrungen festgehalten.
+              </p>
+              <div class="aktionen"><a class="textlink" href="#eintragen">Zum Eintragsformular</a></div>
+            </div>
+            <figure class="bildrahmen querformat">
+              <img
+                src="assets/linde-768.webp"
+                width="768"
+                height="512"
+                alt="Laubbaum auf einer hellen Blumenwiese"
+              />
+            </figure>
+          </header>
+          <div class="gaesteansicht">
+            <section class="gastliste" aria-label="Einträge">
+              <div id="lokale-eintraege"></div>
+              <article class="gastnotiz">
+                <header>
+                  <h2>Sabrina</h2>
+                  <time datetime="2024-06-21T11:34:00">21. Juni 2024 · 11.34 Uhr</time>
+                </header>
+                <p>
+                  Liebe Maria<br />In der Schwere und Trauer vor unserer Sitzung war ich danach gestärkt und
+                  mit Zuversicht. Es hat richtig gut getan, ich fühlte mich verstanden. Ich konnte sehr viel
+                  aus der Sitzung mitnehmen und Lernen und kann es jetzt umsetzen. Es ist immer wieder
+                  spannend. Dein Wissen und deine Art &amp; Weise ist wunderbar! Ich danke dir von ganzem
+                  Herzen!
+                </p>
+                <p>
+                  Mögen noch viele weitere zu Dir finden und von deinem Wissen und deiner Person profitieren
+                </p>
+              </article>
+              <article class="gastnotiz">
+                <header>
+                  <h2>Andrea</h2>
+                  <time datetime="2023-12-17T14:48:00">17. Dezember 2023 · 14.48 Uhr</time>
+                </header>
+                <p>
+                  Liebe Maria,<br />bei unserem Gespräch über meinen Baumgarten und den Essenzen habe ich mehr
+                  über mein Leben und meine Situation verstanden und auch die Diagramme gaben mir mehr
+                  Einblick über mein bisheriges Leben und meine noch kommenden &quot;Lernfelder&quot;.<br />Auch
+                  mit der Kosmetik bin ich sehr glücklich, sie ist ganz besonders und man merkt das schon bei
+                  der ersten Anwendung.<br />Ich freue mich immer auf ein Packet von dir, weil soooo viel
+                  Liebe von dir drinnen ist und deine Beratung ist sehr wertvoll!<br />Mögen viele Menschen zu
+                  dir finden, die du mit deiner Begeisterung und deinem Wissen erfreuen kannst!<br />Ich danke
+                  dir von Herzen, Andrea
+                </p>
+              </article>
+              <article class="gastnotiz">
+                <header>
+                  <h2>Manu</h2>
+                  <time datetime="2023-08-29T13:00:00">29. August 2023 · 13.00 Uhr</time>
+                </header>
+                <p>
+                  Hallo liebe Maria, ich habe dich persönlich als sehr einfühlsame Person kennengelernt &amp;
+                  wir sind auf das Thema Bäume gekommen. Gleich im ersten Gespräch hat so vieles Sinn gemacht,
+                  das ich unbedingt mehr erfahren wollte. Das ganze hat dann telefonisch bestens funktioniert.
+                  Du hast mich gut auf den Termin vorbereitet &amp; mir anschliessend die Unterlagen &amp;
+                  richtigen Essenzen zugeschickt. Eine Überweisung in die Schweiz ist aus Deutschland ziemlich
+                  teuer. Aber du hast mir sehr geholfen, eine Alternative angeboten, um kostenlos zu
+                  überweisen. Ich kann einen Termin bei dir wirklich gut weiter empfehlen. Vielen Dank für
+                  alles &amp; viel Erfolg. Liebe Grüsse, Manu
+                </p>
+              </article>
+              <article class="gastnotiz">
+                <header>
+                  <h2>Margarita Bellmont</h2>
+                  <time datetime="2020-05-05T14:39:00">5. Mai 2020 · 14.39 Uhr</time>
+                </header>
+                <p>
+                  Danke dir liebe Maria für die Eifache und Zeitentsprechende Beratung bin überglücklich mit
+                  Kosmetik und Baum elixirs deine Weisheit zahlt sich bei mir aus in Dankbarkeit Margarita
+                </p>
+              </article>
+              <article class="gastnotiz">
+                <header>
+                  <h2>Simona</h2>
+                  <time datetime="2020-02-26T08:43:00">26. Februar 2020 · 08.43 Uhr</time>
+                </header>
+                <p>Liebe Maria</p>
+                <p>
+                  Es hat mich sehr gefreut, dass sich unsere Wege gekreuzt haben und ich dich kennen lernen
+                  durfte.<br />Die Sitzung bei dir war sehr aufschlussreich und ich war sehr erstaunt, was du
+                  über mich und mein Leben heraus gefunden hast, obwohl wir uns eigentlich überhaupt nicht
+                  kannten.<br />Nun bin ich gespannt was die Zeit bringt. Ich halte dich auf jeden Fall auf
+                  dem Laufenden.
+                </p>
+                <p>Herzliche Grüsse</p>
+                <p>Simona</p>
+              </article>
+              <article class="gastnotiz">
+                <header>
+                  <h2>Verena</h2>
+                  <time datetime="2018-07-25T18:34:00">25. Juli 2018 · 18.34 Uhr</time>
+                </header>
+                <p>
+                  Liebe Maria,<br />Du hast Deine Homepage mit ganz viel Liebe gestaltet. Mögen viele Menschen
+                  sich für Dein grosses Wissen öffnen und sich von Deiner Begeisterung für die Bäume anstecken
+                  lassen!<br />Herzlichst<br />Verena
+                </p>
+              </article>
+            </section>
+            <aside class="schreibplatz" id="eintragen">
+              <h2>Dein Eintrag</h2>
+              <p>Neue Einträge sind nur in diesem Browser sichtbar.</p>
+              <form class="formular" id="gastformular" hidden>
+                <label>Dein Name<input name="name" required maxlength="100" autocomplete="name" /></label
+                ><label
+                  >Dein Eintrag<textarea
+                    name="nachricht"
+                    required
+                    maxlength="5000"
+                    rows="5"
+                  ></textarea></label
+                ><button class="knopf" type="submit">Eintrag lokal speichern</button>
+                <p data-antwort class="rueckmeldung" aria-live="polite"></p>
+              </form>
+              <noscript><p>Für einen Eintrag ist JavaScript erforderlich.</p></noscript>
+            </aside>
+          </div>
+        </main>
+        <footer class="fuss">
+          <div class="linie blattlinie" aria-hidden="true">
+            <img src="assets/blattornament.webp" alt="" width="58" height="40" />
+          </div>
+          <div class="fussinhalt">
+            <a class="fussmarke" href="index.html"
+              ><img
+                src="assets/baumheilkraft-logo.jpg"
+                width="1254"
+                height="1254"
+                loading="lazy"
+                alt=""
+              />Baumheilkraft<span>Maria Siegrist-Bellmont · Hüntwangen</span></a
+            >
+            <nav aria-label="Praxis und Angebote">
+              <a href="ausbildung.html">Meine Ausbildung</a><a href="coaching.html">Coaching</a
+              ><a href="delphis-kosmetik.html">Delphis-Kosmetik</a><a href="blog.html">Blog</a
+              ><a href="links.html">Empfehlungen</a><a href="newsletter.html">Newsletter</a>
+            </nav>
+            <nav aria-label="Service und Rechtliches">
+              <a href="warenkorb.html">Warenkorb</a><a href="lieferung.html">Lieferung und Zahlung</a
+              ><a href="agb.html">AGB</a><a href="impressum.html">Impressum</a
+              ><a href="datenschutz.html">Datenschutz</a>
+            </nav>
+          </div>
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>
