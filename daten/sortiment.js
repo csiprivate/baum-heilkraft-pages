@@ -865,7 +865,7 @@ globalThis.BaumheilkraftSortiment = {
     },
     {
       "slug": "delphis-sonnenflege-apres-sun-200ml",
-      "name": "DELPHIS Sonnenflege - Apres Sun. 200ml",
+      "name": "DELPHIS Sonnenpflege – Après Sun 200 ml",
       "category": "natur-kosmetik",
       "short": "Diese Sonnenpflege harmonisiert die Haut nach dem Sonnenbad.",
       "description": "<p>Diese Sonnenpflege harmonisiert die Haut nach dem Sonnenbad.</p><p>Nach dem Sonnenbad ist es unerlässlich, die Haut zu pflegen und zu regenerieren. Wirkstoffe, die die Zirkulation und Reparation anreen, spenden intensiv die nötige Pflege (ohne     Lichtschutzfaktor).</p><p>Schwingungs Essenzen: Farbe: kanariengelb, grasgrün, parrot grün,</p><p>Mineralien: Natr. a., Picr. acid., Pflanzenwirkstoffe: Carbo veg.,</p><p>Wirkstoff: Gelee Royal</p>",
@@ -875,7 +875,7 @@ globalThis.BaumheilkraftSortiment = {
       "images": [
         {
           "src": "assets/produkte/delphis-sonnenflege-apres-sun-200ml.webp",
-          "alt": "DELPHIS Sonnenflege - Apres Sun. 200ml",
+          "alt": "DELPHIS Sonnenpflege – Après Sun 200 ml",
           "width": 500,
           "height": 500
         }
@@ -903,7 +903,7 @@ globalThis.BaumheilkraftSortiment = {
     },
     {
       "slug": "delphis-hair-repair-pflegekur-fuer-alle-haartypen-20ml",
-      "name": "DELPHIS Hair Repair Pflegekur für alle Haartypen. 20ml",
+      "name": "DELPHIS Hair Repair Pflegekur für alle Haartypen 200 ml",
       "category": "natur-kosmetik",
       "short": "Natürlicher Conditioner für alle Haartypen.",
       "description": "<p><strong>Natürlicher Conditioner für alle Haartypen.</strong></p><p>Die Wirkstoffe aus der Natur, die ätherischen Öle, das wirksame Arganöl aus Kernen des in Marokko beheimateten Argonbaumes und die energetischen Wirkstoffe von den Blättern der Bäume und Früchte     sowie hochwirksame energetisch aufbereitete Vitamine und Minerale wirken nachhaltig und überzeugend.</p><p>Mit energetischen Inhaltsstoffen nach Richter.</p>",
@@ -913,7 +913,7 @@ globalThis.BaumheilkraftSortiment = {
       "images": [
         {
           "src": "assets/produkte/delphis-hair-repair-pflegekur-fuer-alle-haartypen-20ml.webp",
-          "alt": "DELPHIS Hair Repair Pflegekur für alle Haartypen. 20ml",
+          "alt": "DELPHIS Hair Repair Pflegekur für alle Haartypen 200 ml",
           "width": 500,
           "height": 500
         }
@@ -922,7 +922,7 @@ globalThis.BaumheilkraftSortiment = {
     },
     {
       "slug": "delphis-heilerdenmaske-gesichtsmaske-50ml",
-      "name": "DELPHIS Heilerdenmaske - Gesichtsmaske. 50ml",
+      "name": "DELPHIS Heilerdenmaske – Gesichtsmaske 50 ml",
       "category": "natur-kosmetik",
       "short": "DELPHIS Heilerdenmaske regeneriert die Haut von Gesicht und Hals und fördert den Stoffwechsel in jeder Zelle.",
       "description": "<p>DELPHIS Heilerdenmaske regeneriert die Haut von Gesicht und Hals und fördert den Stoffwechsel in jeder Zelle.</p><p>Aus mineralreicher Heilerde und nährenden Ölen stabilisiert sich das Stütz- und Bindegewebe.</p><p>Die Zellen selbst erfahren höchste Pflege durch bio-energetische Informationsmuster.</p><p>Mit energetischen Inhaltsstoffen nach Richter.</p>",
@@ -932,7 +932,7 @@ globalThis.BaumheilkraftSortiment = {
       "images": [
         {
           "src": "assets/produkte/delphis-heilerdenmaske-gesichtsmaske-50ml.webp",
-          "alt": "DELPHIS Heilerdenmaske - Gesichtsmaske. 50ml",
+          "alt": "DELPHIS Heilerdenmaske – Gesichtsmaske 50 ml",
           "width": 500,
           "height": 500
         }
@@ -1038,10 +1038,10 @@ globalThis.BaumheilkraftSortiment = {
       "stock": "available",
       "images": [
         {
-          "src": "assets/produkte/coaching-in-der-praxisraeumlichkeit.webp",
-          "alt": "Coaching in der Praxisräumlichkeit",
-          "width": 736,
-          "height": 604
+          "src": "assets/baumheilkraft-logo.jpg",
+          "alt": "Baumheilkraft – Maria Siegrist",
+          "width": 1254,
+          "height": 1254
         }
       ],
       "video": null
