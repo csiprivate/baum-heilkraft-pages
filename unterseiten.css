@@ -672,9 +672,19 @@ figcaption,
 .korbzeile small {
   display: block;
 }
+.lieferwahl,
 .korbsummen {
   margin: 1.5rem 0 0 auto;
   max-width: 25rem;
+}
+.lieferwahl select {
+  margin-top: 0.4rem;
+}
+.lieferwahl + .korbsummen {
+  margin-top: 0.5rem;
+}
+.rechtstext td:last-child {
+  white-space: nowrap;
 }
 .korbsummen div {
   display: flex;

@@ -5,7 +5,9 @@
   const nachSlug = new Map(products.map((produkt) => [produkt.slug, produkt]));
   const kategorien = new Map(categories.map((kat) => [kat.slug, kat]));
   const speichername = "bhk-warenkorb";
-  const versandRappen = 1000;
+  const basisLaender = new Set(["CH", "DE", "LI"]);
+  const basisVersand = 1000;
+  const euVersand = 1600;
   const betrag = new Intl.NumberFormat("de-CH", { style: "currency", currency: "CHF" });
   const geld = (rappen) => betrag.format(rappen / 100);
   const kaufbar = (produkt) => produkt && ["available", "preorder"].includes(produkt.stock);
@@ -30,7 +32,7 @@
   }
 
   function korbSpeichern(korb, meldung) {
-    if (!Number.isSafeInteger(zwischensumme(korb) + versandRappen)) {
+    if (!Number.isSafeInteger(zwischensumme(korb) + euVersand)) {
       meldung.textContent = "Diese Warenkorbmenge kann nicht berechnet werden.";
       return false;
     }
@@ -274,6 +276,7 @@
 
   const positionen = document.getElementById("korbpositionen");
   const bestellung = document.getElementById("bestellanfrage");
+  const lieferland = document.getElementById("lieferland");
   const korbmeldung = document.getElementById("korbmeldung");
 
   function korbzeile(produkt, menge) {
@@ -315,6 +318,23 @@
     return [...korb].reduce((summe, [slug, menge]) => summe + nachSlug.get(slug).cents * menge, 0);
   }
 
+  function kosten(korb) {
+    const warenwert = zwischensumme(korb);
+    const mitVersand = [...korb.keys()].some((slug) => nachSlug.get(slug).category !== "coachings");
+    const versand = mitVersand ? (basisLaender.has(lieferland.value) ? basisVersand : euVersand) : 0;
+    return { warenwert, versand, gesamt: warenwert + versand, mitVersand };
+  }
+
+  function kostenAnzeigen(korb) {
+    const { warenwert, versand, gesamt, mitVersand } = kosten(korb);
+    document.getElementById("lieferwahl").hidden = !mitVersand;
+    lieferland.disabled = !mitVersand;
+    document.getElementById("korbsumme").textContent = geld(warenwert);
+    document.getElementById("korbversand").textContent = geld(versand);
+    document.getElementById("korbtotal").textContent = geld(gesamt);
+    bestellung.querySelector("[data-antwort]").replaceChildren();
+  }
+
   function aktualisieren() {
     const korb = korbLesen();
     const anzahl = [...korb.values()].reduce((summe, menge) => summe + menge, 0);
@@ -339,15 +359,11 @@
     }
     document.getElementById("korbleer").hidden = korb.size !== 0;
     document.getElementById("korbinhalt").hidden = korb.size === 0;
-    const sub = zwischensumme(korb),
-      versand = korb.size ? versandRappen : 0;
-    document.getElementById("korbsumme").textContent = geld(sub);
-    document.getElementById("korbversand").textContent = geld(versand);
-    document.getElementById("korbtotal").textContent = geld(sub + versand);
-    bestellung.querySelector("[data-antwort]").replaceChildren();
+    kostenAnzeigen(korb);
   }
 
   if (positionen) {
+    lieferland.addEventListener("change", () => kostenAnzeigen(korbLesen()));
     positionen.addEventListener("input", (event) => {
       if (event.target.matches("[data-menge]")) event.target.setCustomValidity("");
       bestellung.querySelector("[data-antwort]").replaceChildren();
@@ -407,16 +423,17 @@
         const p = nachSlug.get(slug);
         return menge + " × " + p.name + " à " + geld(p.cents) + " = " + geld(p.cents * menge);
       });
-      const summe = zwischensumme(korb);
+      const { warenwert, versand, gesamt, mitVersand } = kosten(korb);
       const text = [
         "Hallo Maria,",
         "",
         "Ich möchte folgende Artikel anfragen:",
         ...zeilen,
         "",
-        "Zwischensumme: " + geld(summe),
-        "Standardversand: " + geld(versandRappen),
-        "Gesamt: " + geld(summe + versandRappen),
+        ...(mitVersand ? ["Lieferland: " + lieferland.selectedOptions[0].textContent] : []),
+        "Zwischensumme: " + geld(warenwert),
+        "Standardversand: " + geld(versand),
+        "Gesamt: " + geld(gesamt),
         "",
         name,
         adresse,

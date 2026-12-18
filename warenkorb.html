@@ -18,11 +18,11 @@
       crossorigin
     />
     <link rel="stylesheet" href="styles.css" />
-    <link rel="stylesheet" href="unterseiten.css" />
+    <link rel="stylesheet" href="unterseiten.css?v=versand-2" />
     <script src="script.js" defer></script>
     <script src="daten/sortiment.js" defer></script>
     <script src="js/post.js" defer></script>
-    <script src="js/shop.js" defer></script>
+    <script src="js/shop.js?v=versand-2" defer></script>
   </head>
   <body class="unterseite">
     <a class="sprunglink" href="#inhalt">Zum Inhalt</a>
@@ -86,7 +86,46 @@
           </section>
           <div id="korbinhalt" hidden>
             <div class="korbpositionen" id="korbpositionen"></div>
-            <dl class="korbsummen">
+            <div class="lieferwahl" id="lieferwahl">
+              <label for="lieferland">Lieferland</label>
+              <select id="lieferland" form="bestellanfrage" name="lieferland" autocomplete="shipping country" required>
+                <optgroup label="CHF 10.00">
+                  <option value="CH">Schweiz</option>
+                  <option value="DE">Deutschland</option>
+                  <option value="LI">Liechtenstein</option>
+                </optgroup>
+                <optgroup label="Übrige EU-Länder · CHF 16.00">
+                  <option value="BE">Belgien</option>
+                  <option value="BG">Bulgarien</option>
+                  <option value="DK">Dänemark</option>
+                  <option value="EE">Estland</option>
+                  <option value="FI">Finnland</option>
+                  <option value="FR">Frankreich</option>
+                  <option value="GR">Griechenland</option>
+                  <option value="IE">Irland</option>
+                  <option value="IT">Italien</option>
+                  <option value="HR">Kroatien</option>
+                  <option value="LV">Lettland</option>
+                  <option value="LT">Litauen</option>
+                  <option value="LU">Luxemburg</option>
+                  <option value="MT">Malta</option>
+                  <option value="NL">Niederlande</option>
+                  <option value="AT">Österreich</option>
+                  <option value="PL">Polen</option>
+                  <option value="PT">Portugal</option>
+                  <option value="RO">Rumänien</option>
+                  <option value="SE">Schweden</option>
+                  <option value="SK">Slowakei</option>
+                  <option value="SI">Slowenien</option>
+                  <option value="ES">Spanien</option>
+                  <option value="CZ">Tschechien</option>
+                  <option value="HU">Ungarn</option>
+                  <option value="CY">Zypern</option>
+                </optgroup>
+              </select>
+              <a class="textlink" href="kontakt.html">Anderes Lieferziel anfragen</a>
+            </div>
+            <dl class="korbsummen" aria-live="polite">
               <div>
                 <dt>Zwischensumme</dt>
                 <dd id="korbsumme"></dd>
